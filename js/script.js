@@ -37,13 +37,13 @@
     { id: "patricia", n: "Patrícia", r: "Tatuadora", c: ["tat"],
       s: "Fine line, black work, autoral e personalizada.",
       ig: [["uma.vieiraa", "Instagram"]] },
-    { id: "guilherme", n: "Guilherme", r: "Piercer · tatuagem cosmética", c: ["pie", "cos"],
+    { id: "guilherme", n: "Guilherme", r: "Piercer · tatuagem cosmética", c: ["pie", "cos", "out"],
       s: "Piercing (titânio e ouro), tatuagem cosmética de sardas.",
       ig: [["guibo.piercer", "Instagram"]] },
     { id: "rita", n: "Rita", r: "Tatuadora", c: ["tat"],
       s: "Fine line.",
       ig: [["tattoolifeline", "Instagram"]] },
-    { id: "adrii", n: "@adrii.tattoo_", r: "Tatuagem", c: ["tat"],
+    { id: "adrii", n: "Adriana", r: "Tatuagem", c: ["tat"],
       s: "Fine line.",
       ig: [["adrii.tattoo_", "Instagram"]] }
   ];
